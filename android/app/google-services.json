@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342691155507",
+    "project_id": "estudio-bbeb2",
+    "storage_bucket": "estudio-bbeb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342691155507:android:95d5494814469fa6501d46",
+        "android_client_info": {
+          "package_name": "com.example.tarea1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAq0cwy8t8ZTzdR73XVeFfCY0VPVVzt9AU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
